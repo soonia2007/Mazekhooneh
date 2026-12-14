@@ -1,0 +1,621 @@
+/* تنظیمات کلی سایت */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #FAF7F0;
+    color: #40352D;
+}
+/* Menu Page */
+
+.menu-hero {
+    text-align: center;
+    padding: 75px 8%;
+    background-color: #F1E6D6;
+}
+
+.menu-hero span {
+    color: #B96C43;
+    font-weight: 600;
+}
+
+.menu-hero h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.menu-hero p {
+    color: #80766C;
+    line-height: 2;
+}
+
+.menu-section {
+    padding: 55px 8%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* منوی بالای سایت */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 8%;
+    background-color: #FAF7F0;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #B96C43;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar .active {
+    color: #C87549;
+}
+
+.header-btn,
+.main-btn {
+    background-color: #C87549;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.header-btn:hover,
+.main-btn:hover {
+    background-color: #925033;
+}
+
+
+/* بخش اصلی صفحه */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 8%;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.small-title,
+.section-heading span {
+    color: #B96C43;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 43px;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #C87549;
+}
+
+.hero p {
+    color: #80766C;
+    line-height: 2.2;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.second-btn {
+    border: 1px solid #C87549;
+    color: #B96C43;
+    padding: 11px 22px;
+    border-radius: 25px;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 35px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: white;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+
+/* عنوان بخش ها */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #887D72;
+    font-size: 14px;
+}
+
+
+/* دسته بندی غذاها */
+
+.categories,
+.featured {
+    padding: 65px 8%;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background: white;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 20px;
+    transition: 0.3s;
+    border: 1px solid #EFE7DA;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    background: #F3E8D8;
+}
+
+.category-card span {
+    font-size: 40px;
+}
+
+.category-card h3 {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+
+/* کارت غذاها */
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info span {
+    color: #C87549;
+    font-size: 12px;
+}
+
+.food-info h3 {
+    margin: 10px 0;
+}
+
+.food-info p {
+    font-size: 13px;
+    color: #887D72;
+    line-height: 2;
+}
+
+
+/* پایین صفحه */
+
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #46382F;
+    color: white;
+    line-height: 2.5;
+}
+
+.footer h2 {
+    color: #E6B18B;
+}
+
+.footer p {
+    color: #E5DCD3;
+}
+
+.footer small {
+    color: #C5B5A7;
+}
+
+
+/* نمایش مناسب در موبایل */
+
+@media (max-width: 850px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+}
+/* Menu Page */
+
+.menu-hero {
+    text-align: center;
+    padding: 75px 8%;
+    background-color: #F1E6D6;
+}
+
+.menu-hero span {
+    color: #B96C43;
+    font-weight: 600;
+}
+
+.menu-hero h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.menu-hero p {
+    color: #80766C;
+    line-height: 2;
+}
+
+.menu-section {
+    padding: 55px 8%;
+}
+/* Recipes Page */
+
+.recipes-page {
+    padding: 35px 7%;
+}
+
+.recipes-intro {
+    text-align: center;
+    background: #FAF0E5;
+    padding: 35px 20px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+.recipes-intro h1 {
+    color: #C87549;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.recipes-intro p {
+    color: #40352D;
+    line-height: 2;
+}
+
+.recipes-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.recipe-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.recipe-content {
+    padding: 22px;
+}
+
+.recipe-content h2 {
+    color: #C87549;
+    margin-bottom: 10px;
+}
+
+.recipe-content p {
+    color: #777;
+    line-height: 1.8;
+}
+
+.recipe-info {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #FAF0E5;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 18px 0;
+    color: #80543C;
+    font-size: 14px;
+}
+
+.recipe-content h3 {
+    color: #40352D;
+    margin: 20px 0 10px;
+}
+
+.recipe-content ul,
+.recipe-content ol {
+    padding-right: 22px;
+    line-height: 2.2;
+    color: #555;
+}
+
+.recipe-content li {
+    margin-bottom: 5px;
+}
+
+.footer {
+    background: #40352D;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .recipes-container {
+        grid-template-columns: 1fr;
+    }
+
+    .recipes-intro h1 {
+        font-size: 21px;
+    }
+
+    .recipe-card img {
+        height: 220px;
+    }
+}
+/* About Page */
+
+.about-page {
+    padding: 60px 7%;
+    display: flex;
+    justify-content: center;
+}
+
+.about-box {
+    background: #fff;
+    max-width: 750px;
+    width: 100%;
+    padding: 40px;
+    text-align: center;
+    border-radius: 22px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.about-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.about-box h1 {
+    color: #C87549;
+    margin-bottom: 20px;
+}
+
+.about-description {
+    color: #666;
+    line-height: 2.3;
+    margin-bottom: 30px;
+}
+
+.student-info {
+    background: #FAF0E5;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: right;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 5px;
+    border-bottom: 1px solid #E8D8C9;
+    gap: 15px;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item span {
+    color: #80543C;
+}
+
+.info-item strong {
+    color: #40352D;
+}
+
+.about-footer {
+    color: #C87549;
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .about-box {
+        padding: 22px;
+    }
+
+    .info-item {
+        font-size: 14px;
+    }
+}
+/* Sources Page */
+
+.sources-page {
+    padding: 40px 7%;
+}
+
+.sources-intro {
+    text-align: center;
+    background: #FAF0E5;
+    padding: 35px 20px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+.sources-intro h1 {
+    color: #C87549;
+    margin-bottom: 15px;
+}
+
+.sources-intro p {
+    color: #555;
+    line-height: 2;
+}
+
+.sources-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.source-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.source-card:hover {
+    transform: translateY(-6px);
+}
+
+.source-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.source-card h2 {
+    color: #C87549;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.source-card p {
+    color: #666;
+    line-height: 2.2;
+}
+
+.sources-message {
+    text-align: center;
+    background: #FAF0E5;
+    padding: 25px;
+    border-radius: 18px;
+    margin-top: 35px;
+}
+
+.sources-message h3 {
+    color: #C87549;
+    margin-bottom: 12px;
+}
+
+.sources-message p {
+    color: #555;
+    line-height: 2;
+}
+
+@media (max-width: 768px) {
+    .sources-container {
+        grid-template-columns: 1fr;
+    }
+}
